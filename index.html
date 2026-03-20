@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AxiomCore AI — Discover cutting-edge AI apps and intelligent assistants built to supercharge your workflow.">
+  <title>AxiomCore AI — AI Apps & Assistants</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <div class="logo-icon">⚡</div>
+        <span>Axiom<span class="gradient-text">Core</span></span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#apps">Apps</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="nav-cta">Get Started</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Now launching AI-powered tools
+        </div>
+        <h1 class="hero-title">
+          The Future of AI,<br>
+          <span class="gradient-text">Built by AxiomCore</span>
+        </h1>
+        <p class="hero-description">
+          Discover our suite of intelligent AI apps and assistants designed to transform how you work, create, and think. Powered by next-generation models.
+        </p>
+        <div class="hero-actions">
+          <a href="#apps" class="btn btn-primary">
+            <span>Explore Apps</span>
+            <span>→</span>
+          </a>
+          <a href="#how-it-works" class="btn btn-secondary">
+            <span>Learn More</span>
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="stat-number">6+</div>
+            <div class="stat-label">AI Applications</div>
+          </div>
+          <div class="hero-stat">
+            <div class="stat-number">24/7</div>
+            <div class="stat-label">Always Available</div>
+          </div>
+          <div class="hero-stat">
+            <div class="stat-number">∞</div>
+            <div class="stat-label">Possibilities</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED APPS ===== -->
+  <section class="section" id="apps">
+    <div class="container">
+      <div class="apps-header reveal">
+        <span class="section-label">Our Products</span>
+        <h2 class="section-title">AI Apps &amp; <span class="gradient-text">Assistants</span></h2>
+        <p class="section-subtitle">
+          Explore our growing collection of AI-powered applications — each one crafted to solve real problems with intelligence and elegance.
+        </p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs reveal" id="filterTabs">
+        <button class="filter-tab active" data-filter="all">All</button>
+        <button class="filter-tab" data-filter="assistant">Assistants</button>
+        <button class="filter-tab" data-filter="productivity">Productivity</button>
+        <button class="filter-tab" data-filter="creative">Creative</button>
+        <button class="filter-tab" data-filter="developer">Developer</button>
+      </div>
+
+      <!-- Apps Grid -->
+      <div class="apps-grid" id="appsGrid">
+
+        <!-- Card 1: Axiom Chat -->
+        <div class="app-card reveal" data-category="assistant">
+          <div class="app-card-content">
+            <div class="app-card-header">
+              <div class="app-icon purple">💬</div>
+              <span class="app-status live">Live</span>
+            </div>
+            <h3 class="app-card-title">Axiom Chat</h3>
+            <p class="app-card-description">
+              A conversational AI assistant that understands context, remembers your preferences, and delivers precise answers across any topic.
+            </p>
+            <div class="app-card-tags">
+              <span class="app-tag">NLP</span>
+              <span class="app-tag">Chat</span>
+              <span class="app-tag">Multi-turn</span>
+            </div>
+            <div class="app-card-footer">
+              <span class="app-users">⚡ Ready to use</span>
+              <div class="app-arrow">→</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: CodePilot -->
+        <div class="app-card reveal" data-category="developer">
+          <div class="app-card-content">
+            <div class="app-card-header">
+              <div class="app-icon blue">🧑‍💻</div>
+              <span class="app-status live">Live</span>
+            </div>
+            <h3 class="app-card-title">CodePilot</h3>
+            <p class="app-card-description">
+              AI-powered code completion and generation. Write better code faster with intelligent suggestions, refactoring, and real-time debugging.
+            </p>
+            <div class="app-card-tags">
+              <span class="app-tag">Code Gen</span>
+              <span class="app-tag">Autocomplete</span>
+              <span class="app-tag">Debug</span>
+            </div>
+            <div class="app-card-footer">
+              <span class="app-users">⚡ Ready to use</span>
+              <div class="app-arrow">→</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: VisionAI -->
+        <div class="app-card reveal" data-category="creative">
+          <div class="app-card-content">
+            <div class="app-card-header">
+              <div class="app-icon cyan">👁️</div>
+              <span class="app-status beta">Beta</span>
+            </div>
+            <h3 class="app-card-title">VisionAI</h3>
+            <p class="app-card-description">
+              Advanced image recognition, generation, and editing powered by state-of-the-art vision models. See the world through AI eyes.
+            </p>
+            <div class="app-card-tags">
+              <span class="app-tag">Vision</span>
+              <span class="app-tag">Image Gen</span>
+              <span class="app-tag">Recognition</span>
+            </div>
+            <div class="app-card-footer">
+              <span class="app-users">🧪 In beta</span>
+              <div class="app-arrow">→</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4: DataMind -->
+        <div class="app-card reveal" data-category="productivity">
+          <div class="app-card-content">
+            <div class="app-card-header">
+              <div class="app-icon emerald">📊</div>
+              <span class="app-status live">Live</span>
+            </div>
+            <h3 class="app-card-title">DataMind</h3>
+            <p class="app-card-description">
+              Intelligent data analysis that turns raw numbers into actionable insights. Upload, analyze, and visualize — all with natural language.
+            </p>
+            <div class="app-card-tags">
+              <span class="app-tag">Analytics</span>
+              <span class="app-tag">Visualization</span>
+              <span class="app-tag">NL Query</span>
+            </div>
+            <div class="app-card-footer">
+              <span class="app-users">⚡ Ready to use</span>
+              <div class="app-arrow">→</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5: WriteFlow -->
+        <div class="app-card reveal" data-category="creative">
+          <div class="app-card-content">
+            <div class="app-card-header">
+              <div class="app-icon pink">✍️</div>
+              <span class="app-status new">New</span>
+            </div>
+            <h3 class="app-card-title">WriteFlow</h3>
+            <p class="app-card-description">
+              AI writing assistant that helps you draft, edit, and polish any content — from blog posts to emails to technical documentation.
+            </p>
+            <div class="app-card-tags">
+              <span class="app-tag">Writing</span>
+              <span class="app-tag">Content</span>
+              <span class="app-tag">Editing</span>
+            </div>
+            <div class="app-card-footer">
+              <span class="app-users">✨ Just launched</span>
+              <div class="app-arrow">→</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6: VoiceForge -->
+        <div class="app-card reveal" data-category="assistant">
+          <div class="app-card-content">
+            <div class="app-card-header">
+              <div class="app-icon orange">🎙️</div>
+              <span class="app-status beta">Beta</span>
+            </div>
+            <h3 class="app-card-title">VoiceForge</h3>
+            <p class="app-card-description">
+              Natural text-to-speech engine with ultra-realistic voices. Clone, customize, and deploy voice models for any application.
+            </p>
+            <div class="app-card-tags">
+              <span class="app-tag">TTS</span>
+              <span class="app-tag">Voice Clone</span>
+              <span class="app-tag">Audio</span>
+            </div>
+            <div class="app-card-footer">
+              <span class="app-users">🧪 In beta</span>
+              <div class="app-arrow">→</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="section" id="how-it-works">
+    <div class="container">
+      <div class="how-it-works-header reveal">
+        <span class="section-label">Getting Started</span>
+        <h2 class="section-title">How It <span class="gradient-text">Works</span></h2>
+        <p class="section-subtitle">
+          Start using our AI tools in three simple steps. No complex setup required.
+        </p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card reveal">
+          <div class="step-number">1</div>
+          <h3>Browse & Discover</h3>
+          <p>Explore our collection of AI apps. Each one is built for a specific purpose — find the ones that fit your workflow.</p>
+        </div>
+        <div class="step-card reveal">
+          <div class="step-number">2</div>
+          <h3>Connect & Configure</h3>
+          <p>Set up your preferences, connect your tools, and customize the AI to work exactly the way you need it.</p>
+        </div>
+        <div class="step-card reveal">
+          <div class="step-number">3</div>
+          <h3>Launch & Scale</h3>
+          <p>Deploy your AI-powered workflows and watch your productivity soar. Scale effortlessly as your needs grow.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta-section" id="contact">
+    <div class="container">
+      <div class="cta-box reveal">
+        <span class="section-label">Stay Connected</span>
+        <h2 class="section-title">Ready to experience the<br><span class="gradient-text">future of AI?</span></h2>
+        <p class="section-subtitle">
+          Join our mailing list to get early access to new apps, updates, and exclusive AI insights.
+        </p>
+        <form class="cta-form" id="ctaForm" onsubmit="return false;">
+          <input type="email" placeholder="Enter your email" aria-label="Email address" id="emailInput">
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="about">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <div class="logo-icon">⚡</div>
+            <span>Axiom<span class="gradient-text">Core</span></span>
+          </a>
+          <p>Building the next generation of AI applications and intelligent assistants for the modern world.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Products</h4>
+          <a href="#">Axiom Chat</a>
+          <a href="#">CodePilot</a>
+          <a href="#">VisionAI</a>
+          <a href="#">DataMind</a>
+          <a href="#">WriteFlow</a>
+          <a href="#">VoiceForge</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="#">Careers</a>
+          <a href="#">Blog</a>
+          <a href="#">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="#">Documentation</a>
+          <a href="#">API Reference</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 AxiomCore AI. All rights reserved.</span>
+        <div class="footer-social">
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="GitHub">⌨</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
